@@ -4,39 +4,68 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="images/logo_portfolio1.jpg">
 </head>
 <body>
+    <div class="hero">
+        <div class="bg-image"></div>
     <header>
+        <img class="logo" src="images/logo_portfolio1.jpg" alt="Avatar">
         <nav>
-            <ul>
-            <li><a href="#home">home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#work">Work</a></li>
-            <li><a href="#contact">Contact</a></li>
-            </ul>
+            
+            <a class="link" href="#home">home</a>
+            <a class="link" href="#about">About Me</a>
+            <a class="link" href="#work">Work</a>
+            <a class="link" href="#portfolio">Portfolio</a>
+            <a class="link" href="#contact">Contact</a>
+            
         </nav>
     </header>
-    <main>
+    <div class="hero-content">
+        <h1>Bienvenue sur mon portfolio</h1>
+        <p>Je suis développeuse web créative et moderne.</p>
+        <button><a href="#work">More information</a></button>
+    </div>
+    
+        
+    </div>
+    
         <section id="about">
             <h1>About Me</h1>
-            <img src="179265765_1949835268525792_5751818705559137796_n.jpg" alt="photo de profile" width="150" height="150"><br>
-            <p>Passionnée par le développement web et le design digital, je crée des sites modernes, performants et centrés sur l’expérience utilisateur. Mon objectif : transformer chaque idée en une présence en ligne unique et impactante.</p>
+            <div class="about_content">
+                <img src="179265765_1949835268525792_5751818705559137796_n.jpg" alt="photo de profile" width="150" height="150"><br>
+                <p>Je m’appelle Soumaya Bouazza, développeuse web passionnée originaire de Tunisie. Depuis plusieurs années, j’accompagne entreprises, créateurs et indépendants dans la conception de sites modernes, performants et pensés pour offrir une expérience utilisateur fluide.
+
+<br> Mon parcours m’a amenée à maîtriser aussi bien l’intégration front-end que la logique back-end, avec un intérêt particulier pour les interfaces élégantes, les animations raffinées et les structures techniques propres et évolutives. J’accorde une grande importance au design, à la performance et à la qualité du code, car pour moi, un site réussi est un équilibre harmonieux entre esthétique et fonctionnalité.
+
+<br> Chaque projet que je réalise est construit avec soin : je prends le temps de comprendre la vision, les besoins et l’identité de mes clients afin de transformer leurs idées en solutions digitales solides et uniques. Aujourd’hui, je continue de perfectionner mon expertise, d’explorer les nouvelles technologies et de créer des expériences web qui marquent les esprits.</p>
+            </div>
         </section>
         <br>
-        <section>
-            <h1>🎓 Mon parcours éducatif</h1>
+    <main>
+        <section class="competence">
+            <h1>competence</h1>
             <div>
-                <h3>2014 – 2017 | Baccalauréat en sciences économiques et gestion</h3>
+
+            </div>
+        </section>
+        <section class="educ">
+            <h1>🎓 Mon parcours éducatif</h1>
+            <ul>
+            <div class="">
+                <li><h3>2014 – 2017 | Baccalauréat en sciences économiques et gestion</h3></li>
                 <p>Découverte des bases de la comptabilité, de la gestion et du fonctionnement du monde de l’entreprise. Ces années m’ont permis de développer une rigueur d’analyse et un esprit logique.</p>
             </div>
             <div>
-                <h3>2017 – 2019 | Brevet de Technicien Supérieur (BTS) en Multimédia et Communication</h3>
+                <li><h3>2017 – 2019 | Brevet de Technicien Supérieur (BTS) en Multimédia et Communication</h3></li>
                 <p>Formation axée sur la communication visuelle, le marketing digital et la conception de supports multimédias. J’y ai acquis des compétences solides en création graphique, gestion de projets et stratégie de communication.</p>
             </div>
             <div>
-                <h3>2022 – 2024 | Formation en développement web full-stack</h3>
+                <li><h3>2022 – 2024 | Formation en développement web full-stack</h3></li>
                 <p>Apprentissage complet du développement web : HTML, CSS, JavaScript, React.js, Node.js et MongoDB. Une étape décisive qui m’a permis d’unir mes compétences créatives et techniques pour concevoir des projets complets.</p>
             </div>
+            </ul>
         </section>
         <br><br>
         <section id="work">
@@ -57,30 +86,61 @@
                 <h3>2024 – Aujourd’hui | Création de UPRO MEDIA</h3>
                 <p>J’ai fondé UPRO MEDIA, une agence spécialisée dans le développement web et le marketing digital. Mon objectif est d’aider les entreprises et les indépendants à créer une présence en ligne forte, à travers des sites performants, une image cohérente et une stratégie digitale impactante.</p>
             </div>
-        </section><br><br>
-        <section id="contact">
-            <form>
-                <fieldset>
-                    <legend>Working Together</legend>
-                    <label for="firstname">Your FirstName: </label>
-                    <input type="text" id="firstname" placeholder="enter your name.." required><br>
-                    <label for="lastname">Last Name: </label>
-                    <input type="text" id="lastname" placeholder="enter your lastname.." required><br>
-                    <label for="email">Email</label>
-                    <input type="email" id="email" placeholder="enter your email.." required><br>
-                    <label for="phone">Phone :</label>
-                    <input type="tel" id="phone" placeholder="+216 xx xxx xxx" required ><br>
-                    <label for="contact">Why do you contact me :</label>
-                    <input type="checkbox" name="contact">Collaboration
-                    <input type="checkbox" name="contact">recruitement <br>
-                    <label for="object">More information about your Project</label><br>
-                    <textarea name="object" id="object" placeholder="more information..." rows="10" cols="20" required></textarea><br>
-                    <button value="submit">submit</button><br>
-
-                </fieldset>
-            </form>
         </section>
-    </main>
+        </main>
+        <br><br>
+        <section id="contact">
+            <h1>Working Together</h1>
+            <div class="contact_main">
+                <form class="contact_form"> 
+                    <div class="contact_group">
+                        <div class="form_group">                 
+                        <label for="firstname">First Name * </label>
+                        <input type="text" id="firstname" placeholder="enter your name.." required>
+                        
+                        </div>
+                        
+                        <div class="form_group">
+                        <label for="lastname">Last Name  </label>
+                        <input type="text" id="lastname" placeholder="enter your lastname.." >
+                        </div>
+                    </div> 
+
+                    <div class="contact_group">
+                        <div class="form_group">
+                        <label for="email">Email * </label>
+                        <input type="email" id="email" placeholder="enter your email.." required>
+                        </div>
+
+                        <div class="form_group">
+                        <label for="phone">Phone * </label>
+                        <input type="tel" id="phone" placeholder="+216 xx xxx xxx" required >
+                        </div>
+                    </div>
+
+                    <div class="form_group recruit">
+                    <label for="contact">Why do you contact me: </label>
+                    <div>
+                    <input type="radio" name="contact"><p>Collaboration</p>
+                    <input type="radio" name="contact"><p>recruitement </p>
+                    </div>
+                    </div>
+
+                    <div class="form_group">
+                    
+                    <label for="object">Message *</label>
+                    <textarea name="object" id="object" placeholder="more information..." rows="10" cols="20" required></textarea>
+                    </div>
+                    <button value="submit">submit</button><br>
+                </form>
+                <div class="info">
+                    <p>bouazzasouma@gmail.com</p>
+                    <p>+216 27 454 022</p>
+                    <address>08 rue alain savary, france</address>
+                </div>
+            </div>
+        </section>
+    
     <footer>
         <fieldset>
 
